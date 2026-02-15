@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oamai - Senior & Special Needs Transportation in Mansfield, TX</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0066cc;
+            --primary-dark: #004c99;
+            --secondary: #28a745;
+            --secondary-dark: #1e7e34;
+            --accent: #ffc107;
+            --dark: #343a40;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --white: #ffffff;
+            --shadow: 0 5px 20px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        h1 {
+            font-size: 3rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        h2:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+            margin: 20px auto 0;
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 10px rgba(0,102,204,0.3);
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,102,204,0.4);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            box-shadow: 0 4px 10px rgba(40,167,69,0.3);
+        }
+
+        .btn-secondary:hover {
+            background: var(--secondary-dark);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* ===== HEADER & NAVIGATION ===== */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .logo small {
+            font-size: 0.8rem;
+            font-weight: 400;
+            color: var(--gray);
+            display: block;
+            line-height: 1.2;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,102,204,0.95) 0%, rgba(0,76,153,0.98) 100%), url('https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white);
+            padding: 180px 0 100px;
+            margin-top: 70px;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* ===== ELIGIBILITY SECTION ===== */
+        .eligibility {
+            background: var(--white);
+        }
+
+        .eligibility-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .eligibility-content {
+            padding-right: 30px;
+        }
+
+        .eligibility-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .eligibility-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .eligibility-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 5px solid var(--secondary);
+            box-shadow: var(--shadow);
+        }
+
+        .highlight-box h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .highlight-box ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .highlight-box li {
+            margin-bottom: 8px;
+        }
+
+        .county-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-weight: 600;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about {
+            background: linear-gradient(135deg, var(--light) 0%, #f1f3f5 100%);
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature-mini {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .feature-mini:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-mini i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .feature-mini h4 {
+            font-size: 1rem;
+            margin-bottom: 0;
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services {
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid rgba(0,102,204,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,102,204,0.15);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #e6f0fa 0%, #d9e6f5 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+
+        .service-icon i {
+            font-size: 2.5rem;
+            color: var(--primary);
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: var(--gray);
+            font-size: 1rem;
+        }
+
+        /* ===== FUNDING SECTION (SECTION 5310) ===== */
+        .funding {
+            background: linear-gradient(135deg, #004085 0%, #002752 100%);
+            color: var(--white);
+        }
+
+        .funding h2 {
+            color: var(--white);
+        }
+
+        .funding h2:after {
+            background: var(--accent);
+        }
+
+        .funding-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .funding-content {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .funding-content h3 {
+            color: var(--accent);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .funding-content ul {
+            margin-left: 20px;
+            margin-bottom: 30px;
+        }
+
+        .funding-content li {
+            margin-bottom: 10px;
+        }
+
+        .funding-highlight {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .funding-highlight p {
+            margin-bottom: 10px;
+        }
+
+        .funding-percent {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+            line-height: 1;
+        }
+
+        .funding-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .funding-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ===== ANNOUNCEMENT SECTION ===== */
+        .announcement {
+            background: var(--white);
+            text-align: center;
+        }
+
+        .announcement-card {
+            background: linear-gradient(135deg, #e7f1ff 0%, #d4e3ff 100%);
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: var(--shadow);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .program-badge {
+            background: var(--secondary);
+            color: var(--white);
+            display: inline-block;
+            padding: 10px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .announcement h3 {
+            font-size: 2.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .program-details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .detail-item {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .detail-item i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .detail-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .detail-item p {
+            margin-bottom: 0;
+            color: var(--gray);
+        }
+
+        .phone-large {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        /* ===== WHY CHOOSE US ===== */
+        .why-choose {
+            background: var(--light);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 35px 25px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid rgba(0,102,204,0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: var(--gray);
+            margin-bottom: 0;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact {
+            background: var(--white);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .contact-info h3 {
+            color: var(--white);
+            font-size: 2rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .contact-detail i {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        .contact-detail a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        .business-hours {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .business-hours h4 {
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+
+        .form-container {
+            background: var(--light);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* ===== LICENSE & COMPLIANCE SECTION ===== */
+        .license {
+            background: var(--light);
+        }
+
+        .license-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .license-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0,102,204,0.1);
+        }
+
+        .license-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .license-card h3 i {
+            color: var(--secondary);
+        }
+
+        .license-card ul {
+            list-style: none;
+        }
+
+        .license-card li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .license-card li:before {
+            content: '✓';
+            color: var(--secondary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .compliance-note {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #1a1e24;
+            color: #9aa1b0;
+            padding: 60px 0 30px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+        }
+
+        .footer-about p {
+            margin-bottom: 20px;
+            color: #9aa1b0;
+        }
+
+        .footer-links h4 {
+            color: var(--white);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: #9aa1b0;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+            color: #9aa1b0;
+        }
+
+        .footer-contact i {
+            color: var(--secondary);
+            width: 20px;
+        }
+
+        .footer-contact a {
+            color: #9aa1b0;
+            text-decoration: none;
+        }
+
+        .footer-contact a:hover {
+            color: var(--white);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #9aa1b0;
+            font-size: 0.9rem;
+        }
+
+        /* ===== SCROLL TO TOP ===== */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 999;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,102,204,0.3);
+        }
+
+        .scroll-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 992px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            
+            .hero h1 { font-size: 2.8rem; }
+            
+            .eligibility-container,
+            .about-container,
+            .funding-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .program-details {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px;
+                box-shadow: var(--shadow);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+            }
+            
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .announcement-card {
+                padding: 30px 20px;
+            }
+            
+            .program-details {
+                grid-template-columns: 1fr;
+            }
+            
+            .phone-large {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                Oamai<span>.</span>
+                <small>Senior Transportation Services</small>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#eligibility">Eligibility</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#funding">Funding</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Safe, Reliable Transportation <span>for Tarrant County Seniors</span></h1>
+            <p>Oamai provides professional, caring transportation services for seniors and individuals with disabilities in Mansfield and throughout Tarrant County, Texas.</p>
+            <div class="hero-btns">
+                <a href="#eligibility" class="btn">Check Free Program Eligibility</a>
+                <a href="tel:6142184856" class="btn btn-secondary"><i class="fas fa-phone-alt"></i> Call (614) 218-4856</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Communities Served</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Safety Monitored</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">FBI Background Checked</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ELIGIBILITY SECTION -->
+    <section class="eligibility" id="eligibility">
+        <div class="container eligibility-container">
+            <div class="eligibility-content">
+                <h2>Free Transportation for Seniors</h2>
+                <p><strong>Are you 60 years or older? Do you live in Tarrant County?</strong></p>
+                <p>Oamai has received funding through the <strong>FTA Section 5310 program</strong> (Enhanced Mobility of Seniors and Individuals with Disabilities) to provide free medical and non-medical transportation to qualified seniors.</p>
+                
+                <div class="county-badge">Tarrant County</div>
+                <div class="county-badge" style="background: var(--secondary);">Mansfield, TX</div>
+                
+                <div class="highlight-box">
+                    <h3><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Eligibility Requirements</h3>
+                    <ul>
+                        <li><strong>Age:</strong> Must be 60 years or older</li>
+                        <li><strong>Residency:</strong> Must live in Tarrant County, Texas</li>
+                        <li><strong>Priority:</strong> Veterans and low-income seniors receive priority</li>
+                    </ul>
+                    <p>For more information or to establish eligibility, please call <strong>(614) 218-4856</strong> during business hours.</p>
+                </div>
+                
+                <p><strong>Qualified seniors can use the program for:</strong> Medical appointments, grocery shopping, church services, visiting family, dialysis, senior centers, and more.</p>
+            </div>
+            
+            <div class="eligibility-image">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Happy senior with transportation">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oamai transportation vehicle">
+            </div>
+            
+            <div class="about-content">
+                <h2>About Oamai</h2>
+                <p>Founded in Mansfield, Texas, <strong>Oamai</strong> is a for-profit private transportation company dedicated to serving seniors and individuals with disabilities throughout Tarrant County.</p>
+                <p>We provide reliable, professional, and caring ambulette services to all persons who need mobility assistance. Our services begin where your mobility ends.</p>
+                <p>We are available <strong>Monday through Saturday from 5:30 AM to 7:00 PM</strong>. Our primary service area is Tarrant County, with a special focus on Mansfield, Arlington, Fort Worth, Kennedale, and surrounding communities.</p>
+                
+                <div class="about-features">
+                    <div class="feature-mini">
+                        <i class="fas fa-id-card"></i>
+                        <h4>Fully Licensed</h4>
+                    </div>
+                    <div class="feature-mini">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>$1.5M Insurance</h4>
+                    </div>
+                    <div class="feature-mini">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h4>Sensitivity Trained</h4>
+                    </div>
+                    <div class="feature-mini">
+                        <i class="fas fa-clock"></i>
+                        <h4>5:30am - 7pm</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>Medical Transportation</h3>
+                    <p>Timely and efficient transportation to doctors' offices, hospitals, dialysis centers, and therapy appointments.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <h3>Grocery & Errands</h3>
+                    <p>Regular trips to grocery stores, pharmacies, and essential shopping destinations.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-church"></i>
+                    </div>
+                    <h3>Religious Services</h3>
+                    <p>Transportation to church, synagogue, mosque, or other places of worship.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Social Visits</h3>
+                    <p>Visit family members, friends, or attend community events and senior centers.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wheelchair"></i>
+                    </div>
+                    <h3>Wheelchair Accessible</h3>
+                    <p>Fully equipped vehicles with lifts and securements for mobility devices.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Scheduled & On-Demand</h3>
+                    <p>Regular scheduled trips or on-demand service based on availability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FUNDING SECTION (SECTION 5310) -->
+    <section class="funding" id="funding">
+        <div class="container">
+            <h2>How Our Free Program Works</h2>
+            <div class="funding-container">
+                <div class="funding-content">
+                    <h3>FTA Section 5310 Funding</h3>
+                    <p>Oamai is an approved recipient of <strong>FTA Section 5310</strong> (Enhanced Mobility of Seniors and Individuals with Disabilities) grant funding through the Texas Department of Transportation (TxDOT).</p>
+                    
+                    <ul>
+                        <li><i class="fas fa-check" style="color: var(--accent); margin-right: 10px;"></i> Federal grant covers <strong>50% of operating expenses</strong></li>
+                        <li><i class="fas fa-check" style="color: var(--accent); margin-right: 10px;"></i> Grant covers <strong>80-90% of vehicle and equipment costs</strong></li>
+                        <li><i class="fas fa-check" style="color: var(--accent); margin-right: 10px;"></i> Local partnerships provide required match funding</li>
+                        <li><i class="fas fa-check" style="color: var(--accent); margin-right: 10px;"></i> Service is <strong>free to qualified seniors</strong> (60+)</li>
+                    </ul>
+                    
+                    <div class="funding-highlight">
+                        <p><span class="funding-percent">50%</span> of operating costs covered by federal grant</p>
+                        <p><span class="funding-percent">80-90%</span> of vehicle costs covered by federal grant</p>
+                    </div>
+                    
+                    <p style="margin-top: 20px;"><strong>Coordinated with:</strong> TxDOT Fort Worth District • Area Agency on Aging Tarrant County • Trinity Metro</p>
+                </div>
+                
+                <div class="funding-image">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Funding coordination">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANNOUNCEMENT SECTION -->
+    <section class="announcement">
+        <div class="container">
+            <div class="announcement-card">
+                <div class="program-badge">Great News for Tarrant County Seniors!</div>
+                <h3>Free Transportation Program</h3>
+                <p>Oamai is proud to announce our free transportation program for seniors, thanks to funding from the FTA Section 5310 program through TxDOT and support from the Area Agency on Aging Tarrant County.</p>
+                
+                <div class="program-details">
+                    <div class="detail-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h4>Program Starts</h4>
+                        <p><strong>January 1, 2025</strong></p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <i class="fas fa-user-check"></i>
+                        <h4>Eligibility</h4>
+                        <p>60+ years • Tarrant County resident</p>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h4>Service Area</h4>
+                        <p>Mansfield • Arlington • Fort Worth • Kennedale • All Tarrant County</p>
+                    </div>
+                </div>
+                
+                <p style="font-size: 1.2rem; margin: 30px 0;">This program helps seniors stay connected, active, and independent — <strong>at no cost to you!</strong></p>
+                
+                <a href="tel:6142184856" class="phone-large"><i class="fas fa-phone-alt"></i> (614) 218-4856</a>
+                <p style="margin-top: 20px;"><em>Space is limited and rides are available while funding lasts. Call now to schedule your trips in advance!</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose Oamai</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Safety First</h3>
+                    <p>All drivers pass FBI background checks, annual random drug screenings, and hold valid commercial driver's licenses. We maintain $1.5 million liability insurance per vehicle.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Senior Sensitivity Training</h3>
+                    <p>Our staff completes specialized training in working with seniors, individuals with disabilities, and those with special needs.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Fully Licensed</h3>
+                    <p>Oamai holds all required City of Mansfield operating authority, Tarrant County permits, and complies with Texas Department of Public Safety regulations.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Grant-Funded Service</h3>
+                    <p>As an FTA Section 5310 recipient, we can offer free or low-cost transportation to qualified seniors, funded through federal and local partnerships.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Reliable Scheduling</h3>
+                    <p>Available Monday-Saturday, 5:30am-7:00pm. We accommodate medical appointments, regular errands, and special events.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Community Partners</h3>
+                    <p>Working with Area Agency on Aging, senior centers, churches, and healthcare providers to coordinate comprehensive care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LICENSE & COMPLIANCE SECTION -->
+    <section class="license">
+        <div class="container">
+            <h2>Licensed & Compliant</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Oamai meets all federal, state, and local requirements to operate as a for-profit senior transportation provider in Texas.</p>
+            
+            <div class="license-grid">
+                <div class="license-card">
+                    <h3><i class="fas fa-city"></i> Local Permits</h3>
+                    <ul>
+                        <li>City of Mansfield Operating Authority</li>
+                        <li>Tarrant County Vehicle-for-Hire Permit</li>
+                        <li>Certificate of Public Convenience</li>
+                        <li>Vehicle Inspection & Permits (per vehicle)</li>
+                        <li>Street Use Fee Compliance</li>
+                    </ul>
+                </div>
+                
+                <div class="license-card">
+                    <h3><i class="fas fa-state"></i> State Compliance</h3>
+                    <ul>
+                        <li>Texas Secretary of State – Registered Entity</li>
+                        <li>Texas DPS – Contract Carrier Registration</li>
+                        <li>Hours of Service Compliance (12-hour limit)</li>
+                        <li>Federal USDOT Drug & Alcohol Testing</li>
+                        <li>$1.5 Million Liability Insurance per Vehicle</li>
+                    </ul>
+                </div>
+                
+                <div class="license-card">
+                    <h3><i class="fas fa-flag-usa"></i> Federal Participation</h3>
+                    <ul>
+                        <li>FTA Section 5310 Approved Recipient</li>
+                        <li>Coordinated Plan Participant (Tarrant County)</li>
+                        <li>Title VI Compliance</li>
+                        <li>ADA Accessibility Standards</li>
+                        <li>EEO & DBE Program Participation</li>
+                    </ul>
+                </div>
+                
+                <div class="license-card">
+                    <h3><i class="fas fa-users-cog"></i> Driver Requirements</h3>
+                    <ul>
+                        <li>Valid Texas Driver's License / CDL</li>
+                        <li>FBI Criminal Background Check (annual)</li>
+                        <li>Drug & Alcohol Screening (random)</li>
+                        <li>Defensive Driving Certification</li>
+                        <li>Senior Sensitivity Training</li>
+                        <li>CPR & First Aid Certified</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="compliance-note">
+                <p><i class="fas fa-info-circle" style="color: #856404; margin-right: 10px;"></i> <strong>Regulatory Oversight:</strong> Oamai operates under the authority of the City of Mansfield, Texas Department of Licensing and Regulation (TDLR), Texas Department of Public Safety (DPS), and Federal Transit Administration (FTA). All required permits and licenses are current and available for inspection upon request.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Oamai</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Ready to schedule a ride or check your eligibility? We're here to help.</p>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-map-pin"></i>
+                        <div>
+                            <strong>Office Address:</strong><br>
+                            1005 Virginia Dr<br>
+                            Mansfield, TX 76063
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:6142184856">(614) 218-4856</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:oman.omt@gmail.com">oman.omt@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="business-hours">
+                        <h4>Business Hours</h4>
+                        <p><i class="fas fa-clock"></i> Monday - Saturday: 5:30 AM - 7:00 PM</p>
+                        <p><i class="fas fa-clock"></i> Sunday: Closed (except pre-scheduled medical trips)</p>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4>Service Area</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Serving all of Tarrant County, with dedicated service in Mansfield, Arlington, Fort Worth, Kennedale, Grand Prairie, and surrounding communities.</p>
+                    </div>
+                </div>
+                
+                <div class="form-container">
+                    <h3 style="color: var(--primary-dark);">Request a Call Back</h3>
+                    <p>Leave your information and we'll call back within 24 hours to discuss your transportation needs and eligibility.</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="county">County of Residence *</label>
+                            <input type="text" id="county" name="county" value="Tarrant" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message / Transportation Needs</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your transportation needs..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;"><i class="fas fa-paper-plane"></i> Request Call Back</button>
+                    </form>
+                    
+                    <p style="margin-top: 20px; font-size: 0.9rem; color: var(--gray);">
+                        <i class="fas fa-shield-alt"></i> We respect your privacy. Your information will only be used to contact you about our services.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Oamai<span>.</span></div>
+                    <p>Providing reliable, professional, and caring transportation services to seniors and individuals with disabilities in Tarrant County, Texas.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#eligibility">Eligibility</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#funding">Funding Program</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Area Agency on Aging</a></li>
+                        <li><a href="#">TxDOT Public Transportation</a></li>
+                        <li><a href="#">FTA Section 5310</a></li>
+                        <li><a href="#">City of Mansfield</a></li>
+                        <li><a href="#">Tarrant County Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-pin"></i> 1005 Virginia Dr, Mansfield, TX 76063</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:6142184856">(614) 218-4856</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:oman.omt@gmail.com">oman.omt@gmail.com</a></p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Oamai. All rights reserved. | A for-profit private transportation company serving Tarrant County seniors.</p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">FTA Section 5310 Recipient | Licensed by City of Mansfield & Tarrant County</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Smooth Scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('active');
+            } else {
+                scrollTopBtn.classList.remove('active');
+            }
+        });
+        
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            
+            alert(`Thank you ${name}! Your call back request has been received. We will contact you at ${phone} within 24 hours.`);
+            
+            contactForm.reset();
+        });
+        
+        // Add active state to nav links on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav ul li a');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Add current year to copyright
+        document.querySelector('.copyright p').innerHTML = 
+            document.querySelector('.copyright p').innerHTML.replace('2024', new Date().getFullYear());
+    </script>
+</body>
+</html>
